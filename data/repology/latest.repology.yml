@@ -1,16 +1,25 @@
-- repo: kali_rolling
-  subrepo: main
+- repo: debian_11
+  subrepo: bullseye/main
   srcname: docbook
   binnames:
     - docbook
   visiblename: docbook
   version: "4.5"
-  origversion: 4.5-11
+  origversion: 4.5-6
   status: outdated
   maintainers:
     - packages@qa.debian.org
   categories:
     - text
+- repo: aerynos
+  srcname: docbook
+  visiblename: docbook
+  version: "4.5"
+  origversion: null
+  status: outdated
+  summary: Markup schema, suitable for writing technical books and documentation
+  licenses:
+    - DocBook-XML
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: docbook
@@ -22,35 +31,6 @@
   status: outdated
   maintainers:
     - packages@qa.debian.org
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: docbook
-  binnames:
-    - docbook
-  visiblename: docbook
-  version: "4.5"
-  origversion: 4.5-11
-  status: outdated
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - text
-- repo: homebrew
-  srcname: docbook
-  visiblename: docbook
-  version: 5.2.1
-  origversion: null
-  status: newest
-  summary: Standard XML representation system for technical documents
-- repo: aerynos
-  srcname: docbook
-  visiblename: docbook
-  version: "4.5"
-  origversion: null
-  status: outdated
-  summary: Markup schema, suitable for writing technical books and documentation
-  licenses:
-    - DocBook-XML
 - repo: apertis_v2024
   subrepo: v2024/development
   srcname: docbook
@@ -95,19 +75,6 @@
   status: outdated
   maintainers:
     - packages@qa.debian.org
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: docbook
-  binnames:
-    - docbook
-  visiblename: docbook
-  version: "4.5"
-  origversion: 4.5-6
-  status: outdated
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - text
 - repo: debian_12
   subrepo: bookworm/main
   srcname: docbook
@@ -199,32 +166,39 @@
     - packages@qa.debian.org
   categories:
     - text
-- repo: ubuntu_20_04
-  subrepo: focal/universe
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: docbook
   binnames:
     - docbook
   visiblename: docbook
   version: "4.5"
-  origversion: 4.5-6
+  origversion: 4.5-11
   status: outdated
   maintainers:
     - packages@qa.debian.org
   categories:
-    - universe/text
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
+    - text
+- repo: homebrew
+  srcname: docbook
+  visiblename: docbook
+  version: 5.2.1
+  origversion: null
+  status: newest
+  summary: Standard XML representation system for technical documents
+- repo: kali_rolling
+  subrepo: main
   srcname: docbook
   binnames:
     - docbook
   visiblename: docbook
   version: "4.5"
-  origversion: 4.5-9
+  origversion: 4.5-11
   status: outdated
   maintainers:
     - packages@qa.debian.org
   categories:
-    - universe/text
+    - text
 - repo: openbsd
   srcname: textproc/docbook
   binname: docbook
@@ -424,6 +398,32 @@
   visiblename: docbook
   version: "4.5"
   origversion: 4.5-6
+  status: outdated
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - universe/text
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: docbook
+  binnames:
+    - docbook
+  visiblename: docbook
+  version: "4.5"
+  origversion: 4.5-6
+  status: outdated
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - universe/text
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: docbook
+  binnames:
+    - docbook
+  visiblename: docbook
+  version: "4.5"
+  origversion: 4.5-9
   status: outdated
   maintainers:
     - packages@qa.debian.org
